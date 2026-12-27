@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Big Data ML-Based Fake Product Detection</title>
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+  <!-- Animated Aurora Background -->
+  <div class="aurora-bg" aria-hidden="true">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+    <div class="dot-grid"></div>
+  </div>
+
+  <!-- Toast Stack -->
+  <div id="toastStack" class="toast-stack" aria-live="polite"></div>
+
+  <!-- Header -->
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <div class="brand-icon" aria-hidden="true">
+          <div class="radar-ring"></div>
+          <svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+            <path d="m9 12 2 2 4-4"/>
+          </svg>
+        </div>
+        <div>
+          <h1>Big Data <span class="grad-text">ML-Based</span> <span class="ver-tag">v2.0</span></h1>
+          <p class="subtitle">Fake Product Detection &amp; Universal Analysis Suite</p>
+        </div>
+      </div>
+
+      <nav class="nav-tabs" id="navTabs" role="tablist" aria-label="Main sections">
+        <div class="nav-indicator" id="navIndicator" aria-hidden="true"></div>
+        <button class="nav-tab active" data-tab="analyze" role="tab">Scanner</button>
+        <button class="nav-tab" data-tab="batch" role="tab">Bulk Scan</button>
+        <button class="nav-tab" data-tab="catalog" role="tab">Universal Catalog</button>
+        <button class="nav-tab" data-tab="models" role="tab">ML Arena</button>
+        <button class="nav-tab" data-tab="dataset" role="tab">Dataset</button>
+        <button class="nav-tab" data-tab="learn" role="tab">Guide</button>
+      </nav>
+
+      <div class="status-pill" id="modelStatusPill">
+        <span class="pulse-dot"></span>
+        <span>8 Engines Live</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- TAB 1: UNIVERSAL SCANNER -->
+    <section class="tab-panel active" id="tab-analyze">
+      <div class="glass hero-card spotlight">
+        <div class="hero-content">
+          <div class="eyebrow">Universal Product Authenticity Scanner</div>
+          <h2>Detect fakes across <span class="grad-text">any product, any brand</span></h2>
+          <p class="muted">Backed by a 10,000-listing neural + ensemble database spanning 18 categories, 75+ global brands, and intelligent auto-detection for unknown sellers &amp; custom items.</p>
+          <div class="live-ribbon" id="liveRibbon">
+            <div class="ribbon-stat"><strong data-count="10000" id="statListings">10,000</strong><span>Training Listings</span></div>
+            <div class="ribbon-sep"></div>
+            <div class="ribbon-stat"><strong id="statBrands">75</strong><span>Global Brands</span></div>
+            <div class="ribbon-sep"></div>
+            <div class="ribbon-stat"><strong id="statCategories">18</strong><span>Categories</span></div>
+            <div class="ribbon-sep"></div>
+            <div class="ribbon-stat"><strong id="statModels">8</strong><span>ML Detectors</span></div>
+          </div>
+        </div>
+        <div class="preset-showcase">
+          <div class="preset-title">Quick Test Presets</div>
+          <div class="preset-grid" id="presetButtons"></div>
+        </div>
+      </div>
+
+      <div class="glass url-bar spotlight">
+        <div class="url-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+        </div>
+        <input id="fetchUrlInput" type="url" placeholder="Paste any public e-commerce URL to auto-extract title, brand, category & price..." />
+        <button type="button" class="btn btn-secondary" id="fetchUrlBtn">Auto-Fetch URL</button>
+        <span class="fetch-note" id="fetchStatus"></span>
+      </div>
+
+      <div class="analyze-grid">
+        <!-- Input Form -->
+        <form class="glass form-card spotlight" id="analyzeForm">
+          <div class="card-head">
+            <h3>Product &amp; Seller Signals</h3>
+            <div class="threshold-inline">
+              <label for="liveThreshold">Threshold <strong id="liveThresholdVal">0.50</strong></label>
+              <input id="liveThreshold" type="range" min="0.20" max="0.80" step="0.05" value="0.50" />
+            </div>
+          </div>
+
+          <div class="form-section-title">Universal Product Info</div>
+          <div class="form-grid">
+            <div class="field col-2">
+              <label for="f_title">Product Title (any brand or item)</label>
+              <input id="f_title" name="title" type="text" required placeholder="e.g. Nike Dunk Low, Creed Aventus, or any custom product" />
+            </div>
+            <div class="field">
+              <label for="f_brand">Brand (or Auto-Detect)</label>
+              <select id="f_brand" name="brand"></select>
+            </div>
+            <div class="field">
+              <label for="f_category">Category</label>
+              <select id="f_category" name="category"></select>
+            </div>
+            <div class="field">
+              <label for="f_price">Listed Price ($)</label>
+              <input id="f_price" name="price" type="number" step="0.01" min="0.5" required />
+            </div>
+            <div class="field">
+              <label for="f_msrp">Expected MSRP ($)</label>
+              <input id="f_msrp" name="msrp" type="number" step="0.01" min="1" />
+            </div>
+            <div class="field col-2">
+              <label for="f_url">Storefront URL</label>
+              <input id="f_url" name="url" type="text" placeholder="https://www.amazon.com/dp/..." />
+            </div>
+          </div>
+
+          <div class="form-section-title">Listing Copy &amp; Reviews</div>
+          <div class="form-grid">
+            <div class="field col-2">
+              <label for="f_description">Product Description</label>
+              <textarea id="f_description" name="description" rows="2" placeholder="Paste description text..."></textarea>
+            </div>
+            <div class="field col-2">
+              <label for="f_review_sample">Sample Customer Review</label>
+              <textarea id="f_review_sample" name="review_sample" rows="2" placeholder="Paste a representative review..."></textarea>
+            </div>
+          </div>
+
+          <div class="form-section-title">Seller Trust Signals</div>
+          <div class="form-grid cols-3">
+            <div class="field"><label for="f_seller_age_days">Account Age (d)</label><input id="f_seller_age_days" name="seller_age_days" type="number" min="1" value="180" /></div>
+            <div class="field"><label for="f_seller_rating">Seller Rating</label><input id="f_seller_rating" name="seller_rating" type="number" min="1" max="5" step="0.1" value="4.2" /></div>
+            <div class="field"><label for="f_seller_total_sales">Total Sales</label><input id="f_seller_total_sales" name="seller_total_sales" type="number" min="0" value="500" /></div>
+            <div class="field"><label for="f_return_policy_days">Returns (days)</label><input id="f_return_policy_days" name="return_policy_days" type="number" min="0" max="365" value="30" /></div>
+            <div class="field"><label for="f_cancellation_rate">Cancel Rate</label><input id="f_cancellation_rate" name="cancellation_rate" type="number" min="0" max="1" step="0.01" value="0.03" /></div>
+            <div class="field">
+              <label for="f_shipping_origin">Origin</label>
+              <select id="f_shipping_origin" name="shipping_origin">
+                <option value="USA">USA</option><option value="Japan">Japan</option><option value="Germany">Germany</option>
+                <option value="Switzerland">Switzerland</option><option value="South Korea">South Korea</option>
+                <option value="France">France</option><option value="Italy">Italy</option><option value="UK">UK</option>
+                <option value="Canada">Canada</option><option value="Denmark">Denmark</option><option value="China">China</option>
+                <option value="Taiwan">Taiwan</option><option value="Finland">Finland</option><option value="Netherlands">Netherlands</option>
+                <option value="Australia">Australia</option><option value="Authorized Regional Hub">Authorized Regional Hub</option>
+                <option value="Drop-ship Hub">Drop-ship Hub</option><option value="Unverified Warehouse">Unverified Warehouse</option>
+                <option value="Unknown / Unlisted">Unknown / Unlisted</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="toggle-row">
+            <label class="toggle"><input type="checkbox" id="f_is_authorized_seller" /><span>Authorized Dealer</span></label>
+            <label class="toggle"><input type="checkbox" id="f_has_verified_badge" /><span>Verified Badge</span></label>
+            <label class="toggle"><input type="checkbox" id="f_has_stock_photo_only" /><span>Stock Photos Only</span></label>
+          </div>
+
+          <div class="form-section-title">Review Telemetry &amp; Media</div>
+          <div class="form-grid cols-3">
+            <div class="field"><label for="f_review_count">Reviews</label><input id="f_review_count" type="number" min="0" value="120" /></div>
+            <div class="field"><label for="f_avg_rating">Avg Rating</label><input id="f_avg_rating" type="number" min="1" max="5" step="0.1" value="4.5" /></div>
+            <div class="field"><label for="f_verified_purchase_ratio">Verified Ratio</label><input id="f_verified_purchase_ratio" type="number" min="0" max="1" step="0.01" value="0.80" /></div>
+            <div class="field"><label for="f_five_star_ratio">5-Star Ratio</label><input id="f_five_star_ratio" type="number" min="0" max="1" step="0.01" value="0.65" /></div>
+            <div class="field"><label for="f_review_burst_score">Burst Score</label><input id="f_review_burst_score" type="number" min="0" max="1" step="0.01" value="0.15" /></div>
+            <div class="field"><label for="f_duplicate_review_ratio">Duplicate Ratio</label><input id="f_duplicate_review_ratio" type="number" min="0" max="1" step="0.01" value="0.05" /></div>
+            <div class="field"><label for="f_avg_review_length">Avg Words</label><input id="f_avg_review_length" type="number" min="1" value="25" /></div>
+            <div class="field"><label for="f_one_star_ratio">1-Star Ratio</label><input id="f_one_star_ratio" type="number" min="0" max="1" step="0.01" value="0.06" /></div>
+            <div class="field"><label for="f_image_count">Images</label><input id="f_image_count" type="number" min="0" max="30" value="5" /></div>
+          </div>
+
+          <div class="form-actions">
+            <button type="submit" class="btn btn-primary btn-glow" id="analyzeSubmitBtn">
+              <span class="btn-spinner" aria-hidden="true"></span>
+              <span class="btn-text">Analyze With 8 ML Models</span>
+            </button>
+          </div>
+        </form>
+
+        <!-- Results Column -->
+        <div class="results-col" id="resultsCol">
+          <div class="scan-overlay" id="scanOverlay" aria-hidden="true">
+            <div class="scan-beam"></div>
+            <div class="scan-label">Running 8-Model Neural &amp; Ensemble Scan...</div>
+          </div>
+
+          <div class="glass verdict-card spotlight" id="verdictCard">
+            <div class="verdict-top">
+              <div class="gauge-wrap" id="riskGauge"></div>
+              <div class="verdict-info">
+                <span class="verdict-badge" id="verdictBadge">Ready</span>
+                <h3 id="verdictTitle">Awaiting Scan</h3>
+                <p id="verdictMeta" class="muted"></p>
+                <div class="consensus-box" id="consensusBox"></div>
+              </div>
+            </div>
+            <div class="recommendation-box" id="recommendationBox"></div>
+          </div>
+
+          <div class="glass spotlight">
+            <div class="card-head">
+              <h3>8-Model ML Consensus</h3>
+              <span class="badge-subtle">Neural Net + Ensembles + Anomaly</span>
+            </div>
+            <div id="modelVotesChart" class="bars-list"></div>
+          </div>
+
+          <div class="glass spotlight">
+            <div class="card-head">
+              <h3>Feature Attribution</h3>
+              <span class="badge-subtle">Why this score happened</span>
+            </div>
+            <p class="hint">Rose pushes toward counterfeit; emerald pushes toward authenticity.</p>
+            <div id="contributionChart" class="contrib-list"></div>
+          </div>
+
+          <div class="flags-grid">
+            <div class="glass spotlight">
+              <h3 class="text-danger">Red Flags</h3>
+              <div id="redFlagsList" class="flag-items"></div>
+            </div>
+            <div class="glass spotlight">
+              <h3 class="text-success">Trust Signals</h3>
+              <div id="greenFlagsList" class="flag-items"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 2: BULK SCANNER -->
+    <section class="tab-panel" id="tab-batch">
+      <div class="glass hero-strip spotlight">
+        <div>
+          <h2>Bulk Universal Listing Scanner</h2>
+          <p class="muted">Upload a CSV (up to 200 items) or scan our curated 24-product cross-category catalog spanning electronics, watches, perfumes, sneakers, tools &amp; more.</p>
+        </div>
+        <div class="batch-controls">
+          <button type="button" class="btn btn-primary btn-glow" id="runSampleBatchBtn">Scan 24 Universal Items</button>
+          <label class="btn btn-secondary file-label">Upload CSV<input type="file" id="batchFileInput" accept=".csv" hidden /></label>
+          <button type="button" class="btn btn-ghost" id="exportBatchBtn" disabled>Export CSV</button>
+        </div>
+      </div>
+
+      <div class="kpi-row" id="batchKpis" style="display:none"></div>
+
+      <div class="glass" id="batchTableCard" style="display:none">
+        <div class="card-head">
+          <h3>Risk-Ranked Results</h3>
+          <div class="filter-pills" id="batchFilterPills">
+            <button class="pill active" data-filter="all">All</button>
+            <button class="pill" data-filter="high">High Risk</button>
+            <button class="pill" data-filter="medium">Suspicious</button>
+            <button class="pill" data-filter="low">Authentic</button>
+          </div>
+        </div>
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr><th>ID</th><th>Product</th><th>Category</th><th>Price / MSRP</th><th>Risk</th><th>Verdict</th><th>Vote</th><th>Top Signal</th></tr>
+            </thead>
+            <tbody id="batchTableBody"></tbody>
+          </table>
+        </div>
+        <p class="hint">Click any row to jump directly into the animated single-listing deep-dive.</p>
+      </div>
+    </section>
+
+    <!-- TAB 3: UNIVERSAL CATALOG -->
+    <section class="tab-panel" id="tab-catalog">
+      <div class="glass hero-strip spotlight">
+        <div>
+          <h2>Universal Brand &amp; Product Knowledge Base</h2>
+          <p class="muted">Browse every category, global brand, reference MSRP, origin, and flagship SKU built into Big Data ML-Based Fake Product Detection. Click any model to prefill the Scanner instantly.</p>
+        </div>
+        <div class="catalog-search-wrap">
+          <input type="search" id="catalogSearch" placeholder="Search brand, category, or model..." />
+        </div>
+      </div>
+      <div id="catalogGrid" class="catalog-grid"></div>
+    </section>
+
+    <!-- TAB 4: ML ARENA -->
+    <section class="tab-panel" id="tab-models">
+      <div class="kpi-row" id="modelHeroKpis"></div>
+
+      <div class="glass spotlight">
+        <div class="card-head">
+          <h3>8-Detector Benchmark Leaderboard</h3>
+          <button type="button" class="btn btn-secondary btn-sm" id="retrainBtn">Re-Train All 8 Models</button>
+        </div>
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr><th>Algorithm</th><th>Family</th><th>Accuracy</th><th>Precision</th><th>Recall</th><th>F1</th><th>ROC-AUC</th><th>PR-AUC</th><th>CV F1</th><th>Time</th></tr>
+            </thead>
+            <tbody id="benchmarkTableBody"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="two-col">
+        <div class="glass spotlight">
+          <div class="card-head"><h3>ROC Curves (Animated)</h3><span class="badge-subtle">Higher = stronger separation</span></div>
+          <div id="rocChartContainer" class="svg-chart-box"></div>
+        </div>
+        <div class="glass spotlight">
+          <div class="card-head"><h3>Confusion Matrix</h3><select id="cmModelSelect" class="mini-select"></select></div>
+          <div id="confusionMatrixBox" class="cm-wrap"></div>
+          <div id="archetypeAccuracyBox" class="arch-box"></div>
+        </div>
+      </div>
+
+      <div class="two-col">
+        <div class="glass spotlight">
+          <div class="card-head"><h3>Threshold Tuner</h3><span class="badge-subtle" id="tunerLabel">Threshold: 0.50</span></div>
+          <p class="hint">Trade off false positives against missed fakes in real time.</p>
+          <input type="range" id="tunerSlider" min="0.10" max="0.90" step="0.05" value="0.50" class="wide-slider" />
+          <div id="tunerMetrics" class="tuner-metrics"></div>
+          <div id="thresholdChartContainer" class="svg-chart-box"></div>
+        </div>
+        <div class="glass spotlight">
+          <div class="card-head"><h3>Global Feature Importance</h3><span class="badge-subtle">RF + ExtraTrees + GB</span></div>
+          <div id="globalImportanceChart" class="bars-list"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 5: DATASET EXPLORER -->
+    <section class="tab-panel" id="tab-dataset">
+      <div class="kpi-row" id="datasetHeroKpis"></div>
+
+      <div class="two-col">
+        <div class="glass spotlight">
+          <div class="card-head"><h3>Feature Distributions</h3><select id="distSelect" class="mini-select"></select></div>
+          <div id="distChartContainer" class="svg-chart-box"></div>
+          <div class="legend-row">
+            <span><i class="swatch swatch-real"></i> Genuine</span>
+            <span><i class="swatch swatch-fake"></i> Counterfeit</span>
+          </div>
+        </div>
+        <div class="glass spotlight">
+          <div class="card-head"><h3>Counterfeit Rate by Category (18)</h3><span class="badge-subtle">% Fake</span></div>
+          <div id="categoryChart" class="bars-list scrollable-bars"></div>
+        </div>
+      </div>
+
+      <div class="two-col">
+        <div class="glass spotlight">
+          <div class="card-head"><h3>Top Feature Correlations</h3><span class="badge-subtle">Pearson r</span></div>
+          <div id="corrChart" class="contrib-list"></div>
+        </div>
+        <div class="glass spotlight">
+          <div class="card-head"><h3>Fraud Archetypes</h3><span class="badge-subtle">Balanced edge cases</span></div>
+          <div id="archetypesSummary" class="arch-cards"></div>
+        </div>
+      </div>
+
+      <div class="glass">
+        <div class="card-head">
+          <h3>Browse 10,000 Universal Records</h3>
+          <div class="browser-filters">
+            <input type="search" id="dsSearch" placeholder="Search title, brand, ID..." />
+            <select id="dsLabelFilter" class="mini-select">
+              <option value="all">All Labels</option>
+              <option value="fake">Counterfeit Only</option>
+              <option value="genuine">Genuine Only</option>
+            </select>
+            <select id="dsCategoryFilter" class="mini-select"><option value="all">All Categories</option></select>
+          </div>
+        </div>
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead><tr><th>ID</th><th>Product Title</th><th>Brand</th><th>Category</th><th>Price / MSRP</th><th>Age</th><th>Verified %</th><th>Burst</th><th>Label</th></tr></thead>
+            <tbody id="datasetTableBody"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 6: GUIDE -->
+    <section class="tab-panel" id="tab-learn">
+      <div class="glass spotlight">
+        <h2>How Big Data ML-Based Fake Product Detection Works</h2>
+        <p class="muted">From any product URL or title to an explainable 8-model authenticity verdict in milliseconds.</p>
+        <div class="pipeline-diagram">
+          <div class="pipe-step"><div class="pipe-num">1</div><h4>Universal Ingestion</h4><p>Known 75-brand catalog lookup or keyword-based auto-detection for unknown brands and custom items.</p></div>
+          <div class="pipe-arrow">&rarr;</div>
+          <div class="pipe-step"><div class="pipe-num">2</div><h4>32 Signals + NLP</h4><p>Price anomaly, algorithmic typo check, urgency buzzwords, review bursts, warranty proof &amp; TF-IDF n-grams.</p></div>
+          <div class="pipe-arrow">&rarr;</div>
+          <div class="pipe-step"><div class="pipe-num">3</div><h4>8-Model Council</h4><p>Logistic, SVM, Random Forest, Extra Trees, Gradient Boosting, Neural Net (MLP), Ensemble &amp; Isolation Forest.</p></div>
+          <div class="pipe-arrow">&rarr;</div>
+          <div class="pipe-step"><div class="pipe-num">4</div><h4>Explainable Action</h4><p>Animated risk score, model agreement, local feature waterfall, red/green flags &amp; buyer protection guidance.</p></div>
+        </div>
+      </div>
+      <div class="algo-grid">
+        <div class="glass algo-card spotlight"><h3>Logistic Regression</h3><span class="tag-pill">Linear + L2</span><p>Clean, interpretable probability baseline combining standardized signals and TF-IDF text weights.</p></div>
+        <div class="glass algo-card spotlight"><h3>Calibrated Linear SVM</h3><span class="tag-pill">Max-Margin</span><p>High-dimensional hyperplane separating genuine from counterfeit copy &amp; telemetry with Platt calibration.</p></div>
+        <div class="glass algo-card spotlight"><h3>Random Forest</h3><span class="tag-pill">Bagging (180)</span><p>Nonlinear decision forest robust to noisy seller metrics and deep-discount clearance edge cases.</p></div>
+        <div class="glass algo-card spotlight"><h3>Extra Trees</h3><span class="tag-pill">Randomized Forest</span><p>Higher randomness across split thresholds reduces variance and improves generalization on unseen brands.</p></div>
+        <div class="glass algo-card spotlight"><h3>Gradient Boosting</h3><span class="tag-pill">Boosting (130)</span><p>Sequential error-correcting trees excelling on subtle "super-fakes" and hijacked legacy accounts.</p></div>
+        <div class="glass algo-card spotlight"><h3>Neural Network (MLP)</h3><span class="tag-pill">Deep (64&times;32)</span><p>Multi-layer perceptron with early stopping learning smooth cross-signal representations across text &amp; stats.</p></div>
+        <div class="glass algo-card spotlight"><h3>Soft-Voting Ensemble</h3><span class="tag-pill">Meta-Model</span><p>Validation-weighted probability fusion across all 6 supervised architectures for maximum stability.</p></div>
+        <div class="glass algo-card spotlight"><h3>Isolation Forest</h3><span class="tag-pill">Unsupervised</span><p>Trained exclusively on genuine behavior to catch novel scam patterns never seen in training labels.</p></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    Big Data ML-Based Fake Product Detection &middot; 10,000 Listings &middot; 75+ Brands &middot; 18 Categories &middot; 8 ML Engines
+  </footer>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>

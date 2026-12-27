@@ -1,0 +1,1578 @@
+[
+  {
+    "preset": "Fake iPhone 16 Pro ($199)",
+    "analysis": {
+      "listing_summary": {
+        "title": "App1e iPhone 16 Pro 256GB LIMITED TIME 80% OFF!!",
+        "brand": "Apple",
+        "category": "Smartphones & Tablets",
+        "price": 199.0,
+        "msrp": 999.0,
+        "url": "http://luxury-outlet-dealz.xyz/item/iphone-16-pro-cheap",
+        "auto_detected": false
+      },
+      "verdict": "Likely Counterfeit",
+      "verdict_level": "high",
+      "fake_probability": 0.9998,
+      "risk_score": 100.0,
+      "threshold_used": 0.5,
+      "consensus": {
+        "counterfeit_votes": 7,
+        "genuine_votes": 0,
+        "total_models": 7,
+        "agreement_pct": 100
+      },
+      "model_votes": [
+        {
+          "key": "logistic_regression",
+          "name": "Logistic Regression",
+          "fake_probability": 1.0,
+          "risk_score": 100.0,
+          "prediction": "Counterfeit"
+        },
+        {
+          "key": "svm_linear",
+          "name": "Calibrated Linear SVM",
+          "fake_probability": 1.0,
+          "risk_score": 100.0,
+          "prediction": "Counterfeit"
+        },
+        {
+          "key": "random_forest",
+          "name": "Random Forest",
+          "fake_probability": 1.0,
+          "risk_score": 100.0,
+          "prediction": "Counterfeit"
+        },
+        {
+          "key": "extra_trees",
+          "name": "Extra Trees",
+          "fake_probability": 1.0,
+          "risk_score": 100.0,
+          "prediction": "Counterfeit"
+        },
+        {
+          "key": "gradient_boosting",
+          "name": "Gradient Boosting",
+          "fake_probability": 0.9991,
+          "risk_score": 99.9,
+          "prediction": "Counterfeit"
+        },
+        {
+          "key": "neural_net_mlp",
+          "name": "Neural Network (MLP)",
+          "fake_probability": 1.0,
+          "risk_score": 100.0,
+          "prediction": "Counterfeit"
+        },
+        {
+          "key": "ensemble",
+          "name": "Soft-Voting Ensemble",
+          "fake_probability": 0.9998,
+          "risk_score": 100.0,
+          "prediction": "Counterfeit"
+        },
+        {
+          "key": "isolation_forest",
+          "name": "Isolation Forest (Anomaly)",
+          "fake_probability": 1.0,
+          "risk_score": 100.0,
+          "prediction": "Counterfeit"
+        }
+      ],
+      "feature_contributions": [
+        {
+          "feature": "urgency_buzzword_count",
+          "label": "Suspicious/Urgency Buzzwords",
+          "value": 12.0,
+          "genuine_mean": 0.0,
+          "fake_mean": 4.99,
+          "contribution": 5.8817,
+          "impact": "risk"
+        },
+        {
+          "feature": "warranty_mention_count",
+          "label": "Warranty & Proof Signals",
+          "value": 0.0,
+          "genuine_mean": 2.21,
+          "fake_mean": 0.0,
+          "contribution": 3.4006,
+          "impact": "risk"
+        },
+        {
+          "feature": "review_burst_score",
+          "label": "Review Burst Score",
+          "value": 0.89,
+          "genuine_mean": 0.28,
+          "fake_mean": 0.49,
+          "contribution": 1.8314,
+          "impact": "risk"
+        },
+        {
+          "feature": "verified_purchase_ratio",
+          "label": "Verified Purchase Ratio",
+          "value": 0.14,
+          "genuine_mean": 0.77,
+          "fake_mean": 0.5,
+          "contribution": 1.777,
+          "impact": "risk"
+        },
+        {
+          "feature": "duplicate_review_ratio",
+          "label": "Duplicate Review Ratio",
+          "value": 0.62,
+          "genuine_mean": 0.15,
+          "fake_mean": 0.29,
+          "contribution": 1.7766,
+          "impact": "risk"
+        },
+        {
+          "feature": "typo_brand_distance",
+          "label": "Brand Spelling Anomaly",
+          "value": 1.0,
+          "genuine_mean": 0.0,
+          "fake_mean": 0.26,
+          "contribution": 1.4106,
+          "impact": "risk"
+        },
+        {
+          "feature": "exclamation_count",
+          "label": "Exclamation Marks",
+          "value": 5.0,
+          "genuine_mean": 0.01,
+          "fake_mean": 2.31,
+          "contribution": 1.1836,
+          "impact": "risk"
+        },
+        {
+          "feature": "review_velocity_proxy",
+          "label": "Reviews per Seller Day",
+          "value": 16.8889,
+          "genuine_mean": 0.68,
+          "fake_mean": 1.77,
+          "contribution": 1.0749,
+          "impact": "risk"
+        },
+        {
+          "feature": "return_policy_days",
+          "label": "Return Policy (days)",
+          "value": 0.0,
+          "genuine_mean": 28.61,
+          "fake_mean": 12.26,
+          "contribution": 0.7844,
+          "impact": "risk"
+        },
+        {
+          "feature": "price_to_msrp_ratio",
+          "label": "Price / MSRP Ratio",
+          "value": 0.1992,
+          "genuine_mean": 0.83,
+          "fake_mean": 0.51,
+          "contribution": 0.7245,
+          "impact": "risk"
+        },
+        {
+          "feature": "seller_rating",
+          "label": "Seller Rating (1-5)",
+          "value": 3.1,
+          "genuine_mean": 4.38,
+          "fake_mean": 3.76,
+          "contribution": 0.6918,
+          "impact": "risk"
+        },
+        {
+          "feature": "seller_age_days",
+          "label": "Seller Account Age (days)",
+          "value": 9.0,
+          "genuine_mean": 514.58,
+          "fake_mean": 190.39,
+          "contribution": 0.64,
+          "impact": "risk"
+        }
+      ],
+      "red_flags": [
+        {
+          "title": "Extreme Discount vs. MSRP",
+          "detail": "Priced 80% below typical MSRP (20% of retail). Major counterfeit indicator."
+        },
+        {
+          "title": "Brand Typosquatting Detected",
+          "detail": "Title contains \"app1e\", a near-miss misspelling of \"Apple\"."
+        },
+        {
+          "title": "Replica / Urgency Language",
+          "detail": "Detected 12 suspicious or high-pressure sales phrases in listing copy."
+        },
+        {
+          "title": "Brand-New Seller Account",
+          "detail": "Account is only 9 days old with 14 total sales."
+        },
+        {
+          "title": "Low Verified Purchase Rate",
+          "detail": "Only 14% of reviews are verified purchases \u2014 possible review manipulation."
+        },
+        {
+          "title": "Suspicious Review Burst",
+          "detail": "Burst score of 0.89 suggests sudden coordinated/astroturfed reviews."
+        },
+        {
+          "title": "Duplicate / Template Reviews",
+          "detail": "62% of review text appears duplicated or recycled."
+        },
+        {
+          "title": "High-Risk Storefront Domain",
+          "detail": "URL scored 1.00/1.0 due to suspicious TLD, protocol, or promo keywords."
+        },
+        {
+          "title": "No Return Policy",
+          "detail": "Seller offers 0-day returns, preventing buyers from recovering funds."
+        },
+        {
+          "title": "Sparse Stock-Only Imagery",
+          "detail": "Only 2 stock image(s) with no real product photos."
+        },
+        {
+          "title": "Shipping Origin Mismatch",
+          "detail": "Ships from an unverified hub rather than expected Apple regional distribution."
+        }
+      ],
+      "green_flags": [],
+      "recommendation": "Avoid purchasing from this listing. Too many independent pricing, seller, and review manipulation signals point to a counterfeit or scam.",
+      "engineered_features": {
+        "price_to_msrp_ratio": 0.1992,
+        "discount_pct": 80.08,
+        "seller_age_days": 9.0,
+        "seller_rating": 3.1,
+        "seller_total_sales": 14.0,
+        "is_authorized_seller": 0,
+        "return_policy_days": 0.0,
+        "has_verified_badge": 0,
+        "cancellation_rate": 0.25,
+        "review_count": 152.0,
+        "avg_rating": 4.9,
+        "five_star_ratio": 0.91,
+        "one_star_ratio": 0.06,
+        "verified_purchase_ratio": 0.14,
+        "avg_review_length": 7.0,
+        "review_burst_score": 0.89,
+        "duplicate_review_ratio": 0.62,
+        "sentiment_rating_gap": 0.35,
+        "image_count": 2.0,
+        "has_stock_photo_only": 1,
+        "shipping_origin_match": 0,
+        "brand_mismatch_flag": 1,
+        "suspicious_url_score": 1.0,
+        "category_risk_score": 0.81,
+        "typo_brand_distance": 1,
+        "urgency_buzzword_count": 12,
+        "warranty_mention_count": 0,
+        "all_caps_ratio": 0.6552,
+        "exclamation_count": 5,
+        "description_length": 126,
+        "price_log": 5.2983,
+        "review_velocity_proxy": 16.8889
+      }
+    }
+  },
+  {
+    "preset": "Super-Fake Rolex ($6,800)",
+    "analysis": {
+      "listing_summary": {
+        "title": "Rolex Submariner Date 41mm New Imported Stock",
+        "brand": "Rolex",
+        "category": "Luxury Watches",
+        "price": 6800.0,
+        "msrp": 9500.0,
+        "url": "https://www.amazon.com/dp/9988123",
+        "auto_detected": false
+      },
+      "verdict": "Likely Counterfeit",
+      "verdict_level": "high",
+      "fake_probability": 0.9956,
+      "risk_score": 99.6,
+      "threshold_used": 0.5,
+      "consensus": {
+        "counterfeit_votes": 7,
+        "genuine_votes": 0,
+        "total_models": 7,
+        "agreement_pct": 100
+      },
+      "model_votes": [
+        {
+          "key": "logistic_regression",
+          "name": "Logistic Regression",
+          "fake_probability": 1.0,
+          "risk_score": 100.0,
+          "prediction": "Counterfeit"
+        },
+        {
+          "key": "svm_linear",
+          "name": "Calibrated Linear SVM",
+          "fake_probability": 1.0,
+          "risk_score": 100.0,
+          "prediction": "Counterfeit"
+        },
+        {
+          "key": "random_forest",
+          "name": "Random Forest",
+          "fake_probability": 0.991,
+          "risk_score": 99.1,
+          "prediction": "Counterfeit"
+        },
+        {
+          "key": "extra_trees",
+          "name": "Extra Trees",
+          "fake_probability": 0.9861,
+          "risk_score": 98.6,
+          "prediction": "Counterfeit"
+        },
+        {
+          "key": "gradient_boosting",
+          "name": "Gradient Boosting",
+          "fake_probability": 0.9986,
+          "risk_score": 99.9,
+          "prediction": "Counterfeit"
+        },
+        {
+          "key": "neural_net_mlp",
+          "name": "Neural Network (MLP)",
+          "fake_probability": 0.9989,
+          "risk_score": 99.9,
+          "prediction": "Counterfeit"
+        },
+        {
+          "key": "ensemble",
+          "name": "Soft-Voting Ensemble",
+          "fake_probability": 0.9956,
+          "risk_score": 99.6,
+          "prediction": "Counterfeit"
+        },
+        {
+          "key": "isolation_forest",
+          "name": "Isolation Forest (Anomaly)",
+          "fake_probability": 0.4384,
+          "risk_score": 43.8,
+          "prediction": "Genuine"
+        }
+      ],
+      "feature_contributions": [
+        {
+          "feature": "warranty_mention_count",
+          "label": "Warranty & Proof Signals",
+          "value": 0.0,
+          "genuine_mean": 2.21,
+          "fake_mean": 0.0,
+          "contribution": 3.4006,
+          "impact": "risk"
+        },
+        {
+          "feature": "urgency_buzzword_count",
+          "label": "Suspicious/Urgency Buzzwords",
+          "value": 0.0,
+          "genuine_mean": 0.0,
+          "fake_mean": 4.99,
+          "contribution": -1.3778,
+          "impact": "trust"
+        },
+        {
+          "feature": "review_burst_score",
+          "label": "Review Burst Score",
+          "value": 0.64,
+          "genuine_mean": 0.28,
+          "fake_mean": 0.49,
+          "contribution": 0.9444,
+          "impact": "risk"
+        },
+        {
+          "feature": "verified_purchase_ratio",
+          "label": "Verified Purchase Ratio",
+          "value": 0.42,
+          "genuine_mean": 0.77,
+          "fake_mean": 0.5,
+          "contribution": 0.7932,
+          "impact": "risk"
+        },
+        {
+          "feature": "duplicate_review_ratio",
+          "label": "Duplicate Review Ratio",
+          "value": 0.34,
+          "genuine_mean": 0.15,
+          "fake_mean": 0.29,
+          "contribution": 0.5624,
+          "impact": "risk"
+        },
+        {
+          "feature": "is_authorized_seller",
+          "label": "Authorized Seller",
+          "value": 0.0,
+          "genuine_mean": 0.66,
+          "fake_mean": 0.14,
+          "contribution": 0.5518,
+          "impact": "risk"
+        },
+        {
+          "feature": "return_policy_days",
+          "label": "Return Policy (days)",
+          "value": 7.0,
+          "genuine_mean": 28.61,
+          "fake_mean": 12.26,
+          "contribution": 0.5247,
+          "impact": "risk"
+        },
+        {
+          "feature": "shipping_origin_match",
+          "label": "Origin Matches Brand",
+          "value": 0.0,
+          "genuine_mean": 0.75,
+          "fake_mean": 0.3,
+          "contribution": 0.4221,
+          "impact": "risk"
+        },
+        {
+          "feature": "has_verified_badge",
+          "label": "Verified Store Badge",
+          "value": 0.0,
+          "genuine_mean": 0.7,
+          "fake_mean": 0.23,
+          "contribution": 0.3273,
+          "impact": "risk"
+        },
+        {
+          "feature": "exclamation_count",
+          "label": "Exclamation Marks",
+          "value": 0.0,
+          "genuine_mean": 0.01,
+          "fake_mean": 2.31,
+          "contribution": -0.3182,
+          "impact": "trust"
+        },
+        {
+          "feature": "avg_review_length",
+          "label": "Avg Review Length (words)",
+          "value": 16.0,
+          "genuine_mean": 27.03,
+          "fake_mean": 17.97,
+          "contribution": 0.2686,
+          "impact": "risk"
+        },
+        {
+          "feature": "sentiment_rating_gap",
+          "label": "Rating-Sentiment Gap",
+          "value": 0.4,
+          "genuine_mean": 0.23,
+          "fake_mean": 0.41,
+          "contribution": 0.2667,
+          "impact": "risk"
+        }
+      ],
+      "red_flags": [
+        {
+          "title": "Low Verified Purchase Rate",
+          "detail": "Only 42% of reviews are verified purchases \u2014 possible review manipulation."
+        },
+        {
+          "title": "Suspicious Review Burst",
+          "detail": "Burst score of 0.64 suggests sudden coordinated/astroturfed reviews."
+        },
+        {
+          "title": "Duplicate / Template Reviews",
+          "detail": "34% of review text appears duplicated or recycled."
+        },
+        {
+          "title": "Sparse Stock-Only Imagery",
+          "detail": "Only 3 stock image(s) with no real product photos."
+        },
+        {
+          "title": "Shipping Origin Mismatch",
+          "detail": "Ships from an unverified hub rather than expected Rolex regional distribution."
+        }
+      ],
+      "green_flags": [
+        {
+          "title": "Trusted Storefront Domain",
+          "detail": "URL belongs to a recognized marketplace or HTTPS retail domain."
+        }
+      ],
+      "recommendation": "Avoid purchasing from this listing. Too many independent pricing, seller, and review manipulation signals point to a counterfeit or scam.",
+      "engineered_features": {
+        "price_to_msrp_ratio": 0.7158,
+        "discount_pct": 28.42,
+        "seller_age_days": 420.0,
+        "seller_rating": 4.0,
+        "seller_total_sales": 210.0,
+        "is_authorized_seller": 0,
+        "return_policy_days": 7.0,
+        "has_verified_badge": 0,
+        "cancellation_rate": 0.11,
+        "review_count": 29.0,
+        "avg_rating": 4.6,
+        "five_star_ratio": 0.78,
+        "one_star_ratio": 0.12,
+        "verified_purchase_ratio": 0.42,
+        "avg_review_length": 16.0,
+        "review_burst_score": 0.64,
+        "duplicate_review_ratio": 0.34,
+        "sentiment_rating_gap": 0.4,
+        "image_count": 3.0,
+        "has_stock_photo_only": 1,
+        "shipping_origin_match": 0,
+        "brand_mismatch_flag": 0,
+        "suspicious_url_score": 0.0,
+        "category_risk_score": 0.94,
+        "typo_brand_distance": 0,
+        "urgency_buzzword_count": 0,
+        "warranty_mention_count": 0,
+        "all_caps_ratio": 0.1622,
+        "exclamation_count": 0,
+        "description_length": 147,
+        "price_log": 8.8248,
+        "review_velocity_proxy": 0.069
+      }
+    }
+  },
+  {
+    "preset": "Dupe Creed Aventus ($68)",
+    "analysis": {
+      "listing_summary": {
+        "title": "Cr3ed Aventus 100ml EDP FLASH SALE!!",
+        "brand": "Creed",
+        "category": "Fragrances & Perfumes",
+        "price": 68.0,
+        "msrp": 365.0,
+        "url": "http://vip-dupe-warehouse.site/prod/aventus-100ml",
+        "auto_detected": false
+      },
+      "verdict": "Likely Counterfeit",
+      "verdict_level": "high",
+      "fake_probability": 0.9986,
+      "risk_score": 99.9,
+      "threshold_used": 0.5,
+      "consensus": {
+        "counterfeit_votes": 7,
+        "genuine_votes": 0,
+        "total_models": 7,
+        "agreement_pct": 100
+      },
+      "model_votes": [
+        {
+          "key": "logistic_regression",
+          "name": "Logistic Regression",
+          "fake_probability": 1.0,
+          "risk_score": 100.0,
+          "prediction": "Counterfeit"
+        },
+        {
+          "key": "svm_linear",
+          "name": "Calibrated Linear SVM",
+          "fake_probability": 1.0,
+          "risk_score": 100.0,
+          "prediction": "Counterfeit"
+        },
+        {
+          "key": "random_forest",
+          "name": "Random Forest",
+          "fake_probability": 0.9933,
+          "risk_score": 99.3,
+          "prediction": "Counterfeit"
+        },
+        {
+          "key": "extra_trees",
+          "name": "Extra Trees",
+          "fake_probability": 1.0,
+          "risk_score": 100.0,
+          "prediction": "Counterfeit"
+        },
+        {
+          "key": "gradient_boosting",
+          "name": "Gradient Boosting",
+          "fake_probability": 0.9991,
+          "risk_score": 99.9,
+          "prediction": "Counterfeit"
+        },
+        {
+          "key": "neural_net_mlp",
+          "name": "Neural Network (MLP)",
+          "fake_probability": 1.0,
+          "risk_score": 100.0,
+          "prediction": "Counterfeit"
+        },
+        {
+          "key": "ensemble",
+          "name": "Soft-Voting Ensemble",
+          "fake_probability": 0.9986,
+          "risk_score": 99.9,
+          "prediction": "Counterfeit"
+        },
+        {
+          "key": "isolation_forest",
+          "name": "Isolation Forest (Anomaly)",
+          "fake_probability": 1.0,
+          "risk_score": 100.0,
+          "prediction": "Counterfeit"
+        }
+      ],
+      "feature_contributions": [
+        {
+          "feature": "urgency_buzzword_count",
+          "label": "Suspicious/Urgency Buzzwords",
+          "value": 9.0,
+          "genuine_mean": 0.0,
+          "fake_mean": 4.99,
+          "contribution": 4.0669,
+          "impact": "risk"
+        },
+        {
+          "feature": "warranty_mention_count",
+          "label": "Warranty & Proof Signals",
+          "value": 0.0,
+          "genuine_mean": 2.21,
+          "fake_mean": 0.0,
+          "contribution": 3.4006,
+          "impact": "risk"
+        },
+        {
+          "feature": "typo_brand_distance",
+          "label": "Brand Spelling Anomaly",
+          "value": 1.0,
+          "genuine_mean": 0.0,
+          "fake_mean": 0.26,
+          "contribution": 1.4106,
+          "impact": "risk"
+        },
+        {
+          "feature": "verified_purchase_ratio",
+          "label": "Verified Purchase Ratio",
+          "value": 0.28,
+          "genuine_mean": 0.77,
+          "fake_mean": 0.5,
+          "contribution": 1.2851,
+          "impact": "risk"
+        },
+        {
+          "feature": "review_burst_score",
+          "label": "Review Burst Score",
+          "value": 0.72,
+          "genuine_mean": 0.28,
+          "fake_mean": 0.49,
+          "contribution": 1.2282,
+          "impact": "risk"
+        },
+        {
+          "feature": "one_star_ratio",
+          "label": "1-Star Review Ratio",
+          "value": 0.34,
+          "genuine_mean": 0.09,
+          "fake_mean": 0.18,
+          "contribution": 1.1287,
+          "impact": "risk"
+        },
+        {
+          "feature": "sentiment_rating_gap",
+          "label": "Rating-Sentiment Gap",
+          "value": 0.625,
+          "genuine_mean": 0.23,
+          "fake_mean": 0.41,
+          "contribution": 0.9495,
+          "impact": "risk"
+        },
+        {
+          "feature": "exclamation_count",
+          "label": "Exclamation Marks",
+          "value": 4.0,
+          "genuine_mean": 0.01,
+          "fake_mean": 2.31,
+          "contribution": 0.8832,
+          "impact": "risk"
+        },
+        {
+          "feature": "duplicate_review_ratio",
+          "label": "Duplicate Review Ratio",
+          "value": 0.41,
+          "genuine_mean": 0.15,
+          "fake_mean": 0.29,
+          "contribution": 0.866,
+          "impact": "risk"
+        },
+        {
+          "feature": "return_policy_days",
+          "label": "Return Policy (days)",
+          "value": 0.0,
+          "genuine_mean": 28.61,
+          "fake_mean": 12.26,
+          "contribution": 0.7844,
+          "impact": "risk"
+        },
+        {
+          "feature": "price_to_msrp_ratio",
+          "label": "Price / MSRP Ratio",
+          "value": 0.1863,
+          "genuine_mean": 0.83,
+          "fake_mean": 0.51,
+          "contribution": 0.7437,
+          "impact": "risk"
+        },
+        {
+          "feature": "seller_age_days",
+          "label": "Seller Account Age (days)",
+          "value": 22.0,
+          "genuine_mean": 514.58,
+          "fake_mean": 190.39,
+          "contribution": 0.6167,
+          "impact": "risk"
+        }
+      ],
+      "red_flags": [
+        {
+          "title": "Extreme Discount vs. MSRP",
+          "detail": "Priced 81% below typical MSRP (19% of retail). Major counterfeit indicator."
+        },
+        {
+          "title": "Brand Typosquatting Detected",
+          "detail": "Title contains \"cr3ed\", a near-miss misspelling of \"Creed\"."
+        },
+        {
+          "title": "Replica / Urgency Language",
+          "detail": "Detected 9 suspicious or high-pressure sales phrases in listing copy."
+        },
+        {
+          "title": "Brand-New Seller Account",
+          "detail": "Account is only 22 days old with 38 total sales."
+        },
+        {
+          "title": "Low Verified Purchase Rate",
+          "detail": "Only 28% of reviews are verified purchases \u2014 possible review manipulation."
+        },
+        {
+          "title": "Suspicious Review Burst",
+          "detail": "Burst score of 0.72 suggests sudden coordinated/astroturfed reviews."
+        },
+        {
+          "title": "Duplicate / Template Reviews",
+          "detail": "41% of review text appears duplicated or recycled."
+        },
+        {
+          "title": "High-Risk Storefront Domain",
+          "detail": "URL scored 1.00/1.0 due to suspicious TLD, protocol, or promo keywords."
+        },
+        {
+          "title": "No Return Policy",
+          "detail": "Seller offers 0-day returns, preventing buyers from recovering funds."
+        },
+        {
+          "title": "Sparse Stock-Only Imagery",
+          "detail": "Only 2 stock image(s) with no real product photos."
+        },
+        {
+          "title": "Shipping Origin Mismatch",
+          "detail": "Ships from an unverified hub rather than expected Creed regional distribution."
+        },
+        {
+          "title": "Rating vs. Review Text Mismatch",
+          "detail": "Star rating diverges strongly from warning words found inside review text."
+        }
+      ],
+      "green_flags": [],
+      "recommendation": "Avoid purchasing from this listing. Too many independent pricing, seller, and review manipulation signals point to a counterfeit or scam.",
+      "engineered_features": {
+        "price_to_msrp_ratio": 0.1863,
+        "discount_pct": 81.37,
+        "seller_age_days": 22.0,
+        "seller_rating": 3.4,
+        "seller_total_sales": 38.0,
+        "is_authorized_seller": 0,
+        "return_policy_days": 0.0,
+        "has_verified_badge": 0,
+        "cancellation_rate": 0.19,
+        "review_count": 64.0,
+        "avg_rating": 3.5,
+        "five_star_ratio": 0.44,
+        "one_star_ratio": 0.34,
+        "verified_purchase_ratio": 0.28,
+        "avg_review_length": 14.0,
+        "review_burst_score": 0.72,
+        "duplicate_review_ratio": 0.41,
+        "sentiment_rating_gap": 0.625,
+        "image_count": 2.0,
+        "has_stock_photo_only": 1,
+        "shipping_origin_match": 0,
+        "brand_mismatch_flag": 1,
+        "suspicious_url_score": 1.0,
+        "category_risk_score": 0.88,
+        "typo_brand_distance": 1,
+        "urgency_buzzword_count": 9,
+        "warranty_mention_count": 0,
+        "all_caps_ratio": 0.56,
+        "exclamation_count": 4,
+        "description_length": 131,
+        "price_log": 4.2341,
+        "review_velocity_proxy": 2.9091
+      }
+    }
+  },
+  {
+    "preset": "Genuine Sony XM5 ($349)",
+    "analysis": {
+      "listing_summary": {
+        "title": "Sony WH-1000XM5 Wireless Noise-Canceling Headphones - Authentic Retail",
+        "brand": "Sony",
+        "category": "Audio & Headphones",
+        "price": 349.0,
+        "msrp": 399.0,
+        "url": "https://www.bestbuy.com/site/sony-wh1000xm5",
+        "auto_detected": false
+      },
+      "verdict": "Likely Authentic",
+      "verdict_level": "low",
+      "fake_probability": 0.0004,
+      "risk_score": 0.0,
+      "threshold_used": 0.5,
+      "consensus": {
+        "counterfeit_votes": 0,
+        "genuine_votes": 7,
+        "total_models": 7,
+        "agreement_pct": 100
+      },
+      "model_votes": [
+        {
+          "key": "logistic_regression",
+          "name": "Logistic Regression",
+          "fake_probability": 0.0,
+          "risk_score": 0.0,
+          "prediction": "Genuine"
+        },
+        {
+          "key": "svm_linear",
+          "name": "Calibrated Linear SVM",
+          "fake_probability": 0.0,
+          "risk_score": 0.0,
+          "prediction": "Genuine"
+        },
+        {
+          "key": "random_forest",
+          "name": "Random Forest",
+          "fake_probability": 0.0011,
+          "risk_score": 0.1,
+          "prediction": "Genuine"
+        },
+        {
+          "key": "extra_trees",
+          "name": "Extra Trees",
+          "fake_probability": 0.0002,
+          "risk_score": 0.0,
+          "prediction": "Genuine"
+        },
+        {
+          "key": "gradient_boosting",
+          "name": "Gradient Boosting",
+          "fake_probability": 0.001,
+          "risk_score": 0.1,
+          "prediction": "Genuine"
+        },
+        {
+          "key": "neural_net_mlp",
+          "name": "Neural Network (MLP)",
+          "fake_probability": 0.0,
+          "risk_score": 0.0,
+          "prediction": "Genuine"
+        },
+        {
+          "key": "ensemble",
+          "name": "Soft-Voting Ensemble",
+          "fake_probability": 0.0004,
+          "risk_score": 0.0,
+          "prediction": "Genuine"
+        },
+        {
+          "key": "isolation_forest",
+          "name": "Isolation Forest (Anomaly)",
+          "fake_probability": 0.3723,
+          "risk_score": 37.2,
+          "prediction": "Genuine"
+        }
+      ],
+      "feature_contributions": [
+        {
+          "feature": "warranty_mention_count",
+          "label": "Warranty & Proof Signals",
+          "value": 7.0,
+          "genuine_mean": 2.21,
+          "fake_mean": 0.0,
+          "contribution": -16.4001,
+          "impact": "trust"
+        },
+        {
+          "feature": "seller_age_days",
+          "label": "Seller Account Age (days)",
+          "value": 1850.0,
+          "genuine_mean": 514.58,
+          "fake_mean": 190.39,
+          "contribution": -2.2059,
+          "impact": "trust"
+        },
+        {
+          "feature": "seller_total_sales",
+          "label": "Seller Total Sales",
+          "value": 48500.0,
+          "genuine_mean": 6250.41,
+          "fake_mean": 841.53,
+          "contribution": -1.7326,
+          "impact": "trust"
+        },
+        {
+          "feature": "urgency_buzzword_count",
+          "label": "Suspicious/Urgency Buzzwords",
+          "value": 0.0,
+          "genuine_mean": 0.0,
+          "fake_mean": 4.99,
+          "contribution": -1.3778,
+          "impact": "trust"
+        },
+        {
+          "feature": "review_burst_score",
+          "label": "Review Burst Score",
+          "value": 0.09,
+          "genuine_mean": 0.28,
+          "fake_mean": 0.49,
+          "contribution": -1.007,
+          "impact": "trust"
+        },
+        {
+          "feature": "verified_purchase_ratio",
+          "label": "Verified Purchase Ratio",
+          "value": 0.91,
+          "genuine_mean": 0.77,
+          "fake_mean": 0.5,
+          "contribution": -0.9286,
+          "impact": "trust"
+        },
+        {
+          "feature": "duplicate_review_ratio",
+          "label": "Duplicate Review Ratio",
+          "value": 0.02,
+          "genuine_mean": 0.15,
+          "fake_mean": 0.29,
+          "contribution": -0.8252,
+          "impact": "trust"
+        },
+        {
+          "feature": "is_authorized_seller",
+          "label": "Authorized Seller",
+          "value": 1.0,
+          "genuine_mean": 0.66,
+          "fake_mean": 0.14,
+          "contribution": -0.7423,
+          "impact": "trust"
+        },
+        {
+          "feature": "review_count",
+          "label": "Total Review Count",
+          "value": 1240.0,
+          "genuine_mean": 199.44,
+          "fake_mean": 109.03,
+          "contribution": -0.5997,
+          "impact": "trust"
+        },
+        {
+          "feature": "image_count",
+          "label": "Listing Image Count",
+          "value": 8.0,
+          "genuine_mean": 5.14,
+          "fake_mean": 3.2,
+          "contribution": -0.5331,
+          "impact": "trust"
+        },
+        {
+          "feature": "one_star_ratio",
+          "label": "1-Star Review Ratio",
+          "value": 0.04,
+          "genuine_mean": 0.09,
+          "fake_mean": 0.18,
+          "contribution": -0.5278,
+          "impact": "trust"
+        },
+        {
+          "feature": "seller_rating",
+          "label": "Seller Rating (1-5)",
+          "value": 4.82,
+          "genuine_mean": 4.38,
+          "fake_mean": 3.76,
+          "contribution": -0.4995,
+          "impact": "trust"
+        }
+      ],
+      "red_flags": [],
+      "green_flags": [
+        {
+          "title": "Realistic Retail Pricing",
+          "detail": "Price is 87% of expected MSRP for Audio & Headphones."
+        },
+        {
+          "title": "Warranty & Proof Signals",
+          "detail": "Listing cites 7 authenticity markers (warranty, sealed box, invoice)."
+        },
+        {
+          "title": "Established Authorized Seller",
+          "detail": "Active for 1850 days with verified authorization and 48,500 sales."
+        },
+        {
+          "title": "High Verified Purchase Rate",
+          "detail": "91% of reviewers have confirmed purchases."
+        },
+        {
+          "title": "Trusted Storefront Domain",
+          "detail": "URL belongs to a recognized marketplace or HTTPS retail domain."
+        },
+        {
+          "title": "Strong Return Protection",
+          "detail": "Includes a 30-day buyer return policy."
+        }
+      ],
+      "recommendation": "Signals align closely with authentic retail listings. Keep your receipt and confirm the serial number or batch code on the manufacturer's site upon arrival.",
+      "engineered_features": {
+        "price_to_msrp_ratio": 0.8747,
+        "discount_pct": 12.53,
+        "seller_age_days": 1850.0,
+        "seller_rating": 4.82,
+        "seller_total_sales": 48500.0,
+        "is_authorized_seller": 1,
+        "return_policy_days": 30.0,
+        "has_verified_badge": 1,
+        "cancellation_rate": 0.01,
+        "review_count": 1240.0,
+        "avg_rating": 4.62,
+        "five_star_ratio": 0.69,
+        "one_star_ratio": 0.04,
+        "verified_purchase_ratio": 0.91,
+        "avg_review_length": 34.0,
+        "review_burst_score": 0.09,
+        "duplicate_review_ratio": 0.02,
+        "sentiment_rating_gap": 0.405,
+        "image_count": 8.0,
+        "has_stock_photo_only": 0,
+        "shipping_origin_match": 1,
+        "brand_mismatch_flag": 0,
+        "suspicious_url_score": 0.0,
+        "category_risk_score": 0.82,
+        "typo_brand_distance": 0,
+        "urgency_buzzword_count": 0,
+        "warranty_mention_count": 7,
+        "all_caps_ratio": 0.2,
+        "exclamation_count": 0,
+        "description_length": 176,
+        "price_log": 5.8579,
+        "review_velocity_proxy": 0.6703
+      }
+    }
+  },
+  {
+    "preset": "Clearance Nike Dunk ($74)",
+    "analysis": {
+      "listing_summary": {
+        "title": "Certified Open-Box Nike Dunk Low Panda - Authentic Retail",
+        "brand": "Nike",
+        "category": "Sneakers & Footwear",
+        "price": 74.0,
+        "msrp": 140.0,
+        "url": "https://www.nordstrom.com/s/nike-dunk-low-openbox",
+        "auto_detected": false
+      },
+      "verdict": "Likely Authentic",
+      "verdict_level": "low",
+      "fake_probability": 0.0004,
+      "risk_score": 0.0,
+      "threshold_used": 0.5,
+      "consensus": {
+        "counterfeit_votes": 0,
+        "genuine_votes": 7,
+        "total_models": 7,
+        "agreement_pct": 100
+      },
+      "model_votes": [
+        {
+          "key": "logistic_regression",
+          "name": "Logistic Regression",
+          "fake_probability": 0.0,
+          "risk_score": 0.0,
+          "prediction": "Genuine"
+        },
+        {
+          "key": "svm_linear",
+          "name": "Calibrated Linear SVM",
+          "fake_probability": 0.0,
+          "risk_score": 0.0,
+          "prediction": "Genuine"
+        },
+        {
+          "key": "random_forest",
+          "name": "Random Forest",
+          "fake_probability": 0.0011,
+          "risk_score": 0.1,
+          "prediction": "Genuine"
+        },
+        {
+          "key": "extra_trees",
+          "name": "Extra Trees",
+          "fake_probability": 0.0001,
+          "risk_score": 0.0,
+          "prediction": "Genuine"
+        },
+        {
+          "key": "gradient_boosting",
+          "name": "Gradient Boosting",
+          "fake_probability": 0.0008,
+          "risk_score": 0.1,
+          "prediction": "Genuine"
+        },
+        {
+          "key": "neural_net_mlp",
+          "name": "Neural Network (MLP)",
+          "fake_probability": 0.0,
+          "risk_score": 0.0,
+          "prediction": "Genuine"
+        },
+        {
+          "key": "ensemble",
+          "name": "Soft-Voting Ensemble",
+          "fake_probability": 0.0004,
+          "risk_score": 0.0,
+          "prediction": "Genuine"
+        },
+        {
+          "key": "isolation_forest",
+          "name": "Isolation Forest (Anomaly)",
+          "fake_probability": 0.0644,
+          "risk_score": 6.4,
+          "prediction": "Genuine"
+        }
+      ],
+      "feature_contributions": [
+        {
+          "feature": "warranty_mention_count",
+          "label": "Warranty & Proof Signals",
+          "value": 4.0,
+          "genuine_mean": 2.21,
+          "fake_mean": 0.0,
+          "contribution": -7.9141,
+          "impact": "trust"
+        },
+        {
+          "feature": "urgency_buzzword_count",
+          "label": "Suspicious/Urgency Buzzwords",
+          "value": 0.0,
+          "genuine_mean": 0.0,
+          "fake_mean": 4.99,
+          "contribution": -1.3778,
+          "impact": "trust"
+        },
+        {
+          "feature": "seller_age_days",
+          "label": "Seller Account Age (days)",
+          "value": 980.0,
+          "genuine_mean": 514.58,
+          "fake_mean": 190.39,
+          "contribution": -1.0984,
+          "impact": "trust"
+        },
+        {
+          "feature": "review_burst_score",
+          "label": "Review Burst Score",
+          "value": 0.14,
+          "genuine_mean": 0.28,
+          "fake_mean": 0.49,
+          "contribution": -0.8296,
+          "impact": "trust"
+        },
+        {
+          "feature": "verified_purchase_ratio",
+          "label": "Verified Purchase Ratio",
+          "value": 0.87,
+          "genuine_mean": 0.77,
+          "fake_mean": 0.5,
+          "contribution": -0.788,
+          "impact": "trust"
+        },
+        {
+          "feature": "duplicate_review_ratio",
+          "label": "Duplicate Review Ratio",
+          "value": 0.03,
+          "genuine_mean": 0.15,
+          "fake_mean": 0.29,
+          "contribution": -0.7819,
+          "impact": "trust"
+        },
+        {
+          "feature": "is_authorized_seller",
+          "label": "Authorized Seller",
+          "value": 1.0,
+          "genuine_mean": 0.66,
+          "fake_mean": 0.14,
+          "contribution": -0.7423,
+          "impact": "trust"
+        },
+        {
+          "feature": "sentiment_rating_gap",
+          "label": "Rating-Sentiment Gap",
+          "value": 0.1475,
+          "genuine_mean": 0.23,
+          "fake_mean": 0.41,
+          "contribution": -0.4996,
+          "impact": "trust"
+        },
+        {
+          "feature": "one_star_ratio",
+          "label": "1-Star Review Ratio",
+          "value": 0.06,
+          "genuine_mean": 0.09,
+          "fake_mean": 0.18,
+          "contribution": -0.4174,
+          "impact": "trust"
+        },
+        {
+          "feature": "seller_rating",
+          "label": "Seller Rating (1-5)",
+          "value": 4.65,
+          "genuine_mean": 4.38,
+          "fake_mean": 3.76,
+          "contribution": -0.3817,
+          "impact": "trust"
+        },
+        {
+          "feature": "seller_total_sales",
+          "label": "Seller Total Sales",
+          "value": 12400.0,
+          "genuine_mean": 6250.41,
+          "fake_mean": 841.53,
+          "contribution": -0.3531,
+          "impact": "trust"
+        },
+        {
+          "feature": "shipping_origin_match",
+          "label": "Origin Matches Brand",
+          "value": 1.0,
+          "genuine_mean": 0.75,
+          "fake_mean": 0.3,
+          "contribution": -0.3522,
+          "impact": "trust"
+        }
+      ],
+      "red_flags": [
+        {
+          "title": "Steep Below-Retail Discount",
+          "detail": "Listed 47% below MSRP. Verify authorized liquidation proof."
+        }
+      ],
+      "green_flags": [
+        {
+          "title": "Warranty & Proof Signals",
+          "detail": "Listing cites 4 authenticity markers (warranty, sealed box, invoice)."
+        },
+        {
+          "title": "Established Authorized Seller",
+          "detail": "Active for 980 days with verified authorization and 12,400 sales."
+        },
+        {
+          "title": "High Verified Purchase Rate",
+          "detail": "87% of reviewers have confirmed purchases."
+        },
+        {
+          "title": "Trusted Storefront Domain",
+          "detail": "URL belongs to a recognized marketplace or HTTPS retail domain."
+        },
+        {
+          "title": "Strong Return Protection",
+          "detail": "Includes a 30-day buyer return policy."
+        }
+      ],
+      "recommendation": "Signals align closely with authentic retail listings. Keep your receipt and confirm the serial number or batch code on the manufacturer's site upon arrival.",
+      "engineered_features": {
+        "price_to_msrp_ratio": 0.5286,
+        "discount_pct": 47.14,
+        "seller_age_days": 980.0,
+        "seller_rating": 4.65,
+        "seller_total_sales": 12400.0,
+        "is_authorized_seller": 1,
+        "return_policy_days": 30.0,
+        "has_verified_badge": 1,
+        "cancellation_rate": 0.02,
+        "review_count": 310.0,
+        "avg_rating": 4.41,
+        "five_star_ratio": 0.61,
+        "one_star_ratio": 0.06,
+        "verified_purchase_ratio": 0.87,
+        "avg_review_length": 29.0,
+        "review_burst_score": 0.14,
+        "duplicate_review_ratio": 0.03,
+        "sentiment_rating_gap": 0.1475,
+        "image_count": 6.0,
+        "has_stock_photo_only": 0,
+        "shipping_origin_match": 1,
+        "brand_mismatch_flag": 0,
+        "suspicious_url_score": 0.0,
+        "category_risk_score": 0.86,
+        "typo_brand_distance": 0,
+        "urgency_buzzword_count": 0,
+        "warranty_mention_count": 4,
+        "all_caps_ratio": 0.1915,
+        "exclamation_count": 0,
+        "description_length": 168,
+        "price_log": 4.3175,
+        "review_velocity_proxy": 0.3163
+      }
+    }
+  },
+  {
+    "preset": "Unknown Brand Espresso ($219)",
+    "analysis": {
+      "listing_summary": {
+        "title": "AuraBrew Pro Stainless Espresso Machine - 15 Bar Boiler",
+        "brand": "Other / Custom",
+        "category": "Kitchen & Cookware",
+        "price": 219.0,
+        "msrp": 249.0,
+        "url": "https://www.amazon.com/dp/B09AURABREW",
+        "auto_detected": true
+      },
+      "verdict": "Likely Authentic",
+      "verdict_level": "low",
+      "fake_probability": 0.0294,
+      "risk_score": 2.9,
+      "threshold_used": 0.5,
+      "consensus": {
+        "counterfeit_votes": 0,
+        "genuine_votes": 7,
+        "total_models": 7,
+        "agreement_pct": 100
+      },
+      "model_votes": [
+        {
+          "key": "logistic_regression",
+          "name": "Logistic Regression",
+          "fake_probability": 0.0,
+          "risk_score": 0.0,
+          "prediction": "Genuine"
+        },
+        {
+          "key": "svm_linear",
+          "name": "Calibrated Linear SVM",
+          "fake_probability": 0.0,
+          "risk_score": 0.0,
+          "prediction": "Genuine"
+        },
+        {
+          "key": "random_forest",
+          "name": "Random Forest",
+          "fake_probability": 0.0962,
+          "risk_score": 9.6,
+          "prediction": "Genuine"
+        },
+        {
+          "key": "extra_trees",
+          "name": "Extra Trees",
+          "fake_probability": 0.0762,
+          "risk_score": 7.6,
+          "prediction": "Genuine"
+        },
+        {
+          "key": "gradient_boosting",
+          "name": "Gradient Boosting",
+          "fake_probability": 0.0008,
+          "risk_score": 0.1,
+          "prediction": "Genuine"
+        },
+        {
+          "key": "neural_net_mlp",
+          "name": "Neural Network (MLP)",
+          "fake_probability": 0.0,
+          "risk_score": 0.0,
+          "prediction": "Genuine"
+        },
+        {
+          "key": "ensemble",
+          "name": "Soft-Voting Ensemble",
+          "fake_probability": 0.0294,
+          "risk_score": 2.9,
+          "prediction": "Genuine"
+        },
+        {
+          "key": "isolation_forest",
+          "name": "Isolation Forest (Anomaly)",
+          "fake_probability": 0.0,
+          "risk_score": 0.0,
+          "prediction": "Genuine"
+        }
+      ],
+      "feature_contributions": [
+        {
+          "feature": "warranty_mention_count",
+          "label": "Warranty & Proof Signals",
+          "value": 4.0,
+          "genuine_mean": 2.21,
+          "fake_mean": 0.0,
+          "contribution": -7.9141,
+          "impact": "trust"
+        },
+        {
+          "feature": "urgency_buzzword_count",
+          "label": "Suspicious/Urgency Buzzwords",
+          "value": 0.0,
+          "genuine_mean": 0.0,
+          "fake_mean": 4.99,
+          "contribution": -1.3778,
+          "impact": "trust"
+        },
+        {
+          "feature": "review_burst_score",
+          "label": "Review Burst Score",
+          "value": 0.12,
+          "genuine_mean": 0.28,
+          "fake_mean": 0.49,
+          "contribution": -0.9006,
+          "impact": "trust"
+        },
+        {
+          "feature": "verified_purchase_ratio",
+          "label": "Verified Purchase Ratio",
+          "value": 0.86,
+          "genuine_mean": 0.77,
+          "fake_mean": 0.5,
+          "contribution": -0.7529,
+          "impact": "trust"
+        },
+        {
+          "feature": "is_authorized_seller",
+          "label": "Authorized Seller",
+          "value": 1.0,
+          "genuine_mean": 0.66,
+          "fake_mean": 0.14,
+          "contribution": -0.7423,
+          "impact": "trust"
+        },
+        {
+          "feature": "duplicate_review_ratio",
+          "label": "Duplicate Review Ratio",
+          "value": 0.04,
+          "genuine_mean": 0.15,
+          "fake_mean": 0.29,
+          "contribution": -0.7385,
+          "impact": "trust"
+        },
+        {
+          "feature": "sentiment_rating_gap",
+          "label": "Rating-Sentiment Gap",
+          "value": 0.125,
+          "genuine_mean": 0.23,
+          "fake_mean": 0.41,
+          "contribution": -0.5678,
+          "impact": "trust"
+        },
+        {
+          "feature": "one_star_ratio",
+          "label": "1-Star Review Ratio",
+          "value": 0.05,
+          "genuine_mean": 0.09,
+          "fake_mean": 0.18,
+          "contribution": -0.4726,
+          "impact": "trust"
+        },
+        {
+          "feature": "seller_age_days",
+          "label": "Seller Account Age (days)",
+          "value": 620.0,
+          "genuine_mean": 514.58,
+          "fake_mean": 190.39,
+          "contribution": -0.4538,
+          "impact": "trust"
+        },
+        {
+          "feature": "shipping_origin_match",
+          "label": "Origin Matches Brand",
+          "value": 1.0,
+          "genuine_mean": 0.75,
+          "fake_mean": 0.3,
+          "contribution": -0.3522,
+          "impact": "trust"
+        },
+        {
+          "feature": "has_verified_badge",
+          "label": "Verified Store Badge",
+          "value": 1.0,
+          "genuine_mean": 0.7,
+          "fake_mean": 0.23,
+          "contribution": -0.3506,
+          "impact": "trust"
+        },
+        {
+          "feature": "seller_rating",
+          "label": "Seller Rating (1-5)",
+          "value": 4.6,
+          "genuine_mean": 4.38,
+          "fake_mean": 3.76,
+          "contribution": -0.3471,
+          "impact": "trust"
+        }
+      ],
+      "red_flags": [],
+      "green_flags": [
+        {
+          "title": "Realistic Retail Pricing",
+          "detail": "Price is 88% of expected MSRP for Kitchen & Cookware."
+        },
+        {
+          "title": "Warranty & Proof Signals",
+          "detail": "Listing cites 4 authenticity markers (warranty, sealed box, invoice)."
+        },
+        {
+          "title": "Established Authorized Seller",
+          "detail": "Active for 620 days with verified authorization and 3,400 sales."
+        },
+        {
+          "title": "High Verified Purchase Rate",
+          "detail": "86% of reviewers have confirmed purchases."
+        },
+        {
+          "title": "Trusted Storefront Domain",
+          "detail": "URL belongs to a recognized marketplace or HTTPS retail domain."
+        },
+        {
+          "title": "Strong Return Protection",
+          "detail": "Includes a 30-day buyer return policy."
+        }
+      ],
+      "recommendation": "Signals align closely with authentic retail listings. Keep your receipt and confirm the serial number or batch code on the manufacturer's site upon arrival.",
+      "engineered_features": {
+        "price_to_msrp_ratio": 0.8795,
+        "discount_pct": 12.05,
+        "seller_age_days": 620.0,
+        "seller_rating": 4.6,
+        "seller_total_sales": 3400.0,
+        "is_authorized_seller": 1,
+        "return_policy_days": 30.0,
+        "has_verified_badge": 1,
+        "cancellation_rate": 0.02,
+        "review_count": 184.0,
+        "avg_rating": 4.5,
+        "five_star_ratio": 0.64,
+        "one_star_ratio": 0.05,
+        "verified_purchase_ratio": 0.86,
+        "avg_review_length": 27.0,
+        "review_burst_score": 0.12,
+        "duplicate_review_ratio": 0.04,
+        "sentiment_rating_gap": 0.125,
+        "image_count": 6.0,
+        "has_stock_photo_only": 0,
+        "shipping_origin_match": 1,
+        "brand_mismatch_flag": 0,
+        "suspicious_url_score": 0.0,
+        "category_risk_score": 0.56,
+        "typo_brand_distance": 0,
+        "urgency_buzzword_count": 0,
+        "warranty_mention_count": 4,
+        "all_caps_ratio": 0.1818,
+        "exclamation_count": 0,
+        "description_length": 150,
+        "price_log": 5.3936,
+        "review_velocity_proxy": 0.2968
+      }
+    }
+  }
+]
